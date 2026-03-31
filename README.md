@@ -84,7 +84,7 @@ median : ~0.84
 min : ~0.9954
 max : 0.9994
 
-On average, the data indicates that both papers are slightly positive on average, and they both include extremely negative and extremely positive articles.
+The data indicates that both papers are slightly positive on average, and they both include extremely negative and extremely positive articles.
 
 Visual Findings:
 Boxplot: The Irish Rover has a wider spread of sentiment scores, with more extreme negative and positive articles. The Observer's scores are more tightly clustered around the mean, indicating less extreme polarization overall. 
